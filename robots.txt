@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://yuriko116.github.io/sitemap.xml
