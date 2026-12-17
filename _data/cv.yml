@@ -28,8 +28,8 @@ cv:
         url: https://www.uzh.ch/
         area: Surgical Robotics
         studyType: PhD
-        start_date: 2025.10
-        end_date: 2029
+        start_date: 2025-10
+        end_date: 2029-03
         # score: ""
         # courses: "Theory of Relativity"
         # highlights:
@@ -40,8 +40,8 @@ cv:
         location: Tokyo, Japan
         area: Bioengineering
         studyType: MSc
-        start_date: 2023.04
-        end_date: 2025.10
+        start_date: 2023-04
+        end_date: 2025-10
         # highlights:
         #   - Description 1.
         #   - Description 2.
@@ -50,8 +50,8 @@ cv:
         location: Tokyo, Japan
         area: Mechanical engineering
         studyType: BSc
-        start_date: 2019.04
-        end_date: 2023.10
+        start_date: 2019-04
+        end_date: 2023-03
 
     # Experience:
     #   - company: Institute for Advanced Study, Princeton University
