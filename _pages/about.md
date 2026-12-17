@@ -6,7 +6,7 @@ subtitle: Doctoral student @ <a href='https://arise-lab-leeds.github.io/'>ARISE 
 
 profile:
   align: right
-  image: 2023prof_pic2_03.jpg
+  image: 2023prof_pic2_03.JPG
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>University of Leeds, Leeds, UK</p>
