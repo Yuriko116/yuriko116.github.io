@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Presented our work on Deformation-Aware Autonomous Circular Cutting in an oral session at **SOFA Week 2026**
+Presented our work on cutting simulation in SOFA in an oral session at <b>SOFA Week 2026</b> in Lille, France.

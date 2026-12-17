@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Doctoral student @ <a href='https://arise-lab-leeds.github.io/'>ARISE Lab</a> & <a href='https://stormlabuk.com/'>STORM Lab</a>. University of Leeds.
+subtitle: PhD student @ <a href='https://arise-lab-leeds.github.io/'>ARISE Lab</a> & <a href='https://stormlabuk.com/'>STORM Lab</a>. University of Leeds.
 
 profile:
   align: right
